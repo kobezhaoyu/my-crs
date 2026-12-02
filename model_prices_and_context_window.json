@@ -210,6 +210,7 @@
     "cache_read_input_token_cost_above_100k_tokens": 5e-08,
     "cache_read_input_token_cost_above_100k_tokens_batches": 2.5e-08,
     "cache_read_input_token_cost_batches": 5e-09,
+    "default_reasoning_effort": "medium",
     "input_cost_per_token": 1e-07,
     "input_cost_per_token_above_100k_tokens": 5e-07,
     "input_cost_per_token_above_100k_tokens_batches": 2.5e-07,
@@ -826,6 +827,7 @@
     "cache_creation_input_token_cost_batches": 2.5e-06,
     "cache_read_input_token_cost": 2e-07,
     "cache_read_input_token_cost_batches": 1e-07,
+    "default_reasoning_effort": "medium",
     "input_cost_per_token": 4e-06,
     "input_cost_per_token_batches": 2e-06,
     "litellm_provider": "anthropic",
@@ -3799,8 +3801,8 @@
     "supports_web_search": true
   },
   "gemini-4-argon": {
-    "cache_creation_input_token_cost": 2e-06,
-    "cache_creation_input_token_cost_priority": 3.6e-06,
+    "cache_creation_input_token_cost": 4e-06,
+    "cache_creation_input_token_cost_priority": 7.2e-06,
     "cache_read_input_token_cost": 2e-07,
     "cache_read_input_token_cost_batches": 1e-07,
     "cache_read_input_token_cost_flex": 1e-07,
@@ -3870,6 +3872,8 @@
     "web_search_billing_unit": "per_query"
   },
   "gemini-4-argon-cyber-permissive": {
+    "cache_creation_input_token_cost": 4e-06,
+    "cache_creation_input_token_cost_priority": 7.2e-06,
     "cache_read_input_token_cost": 2e-07,
     "cache_read_input_token_cost_batches": 1e-07,
     "cache_read_input_token_cost_priority": 3.6e-07,
@@ -3935,8 +3939,8 @@
     "web_search_billing_unit": "per_query"
   },
   "gemini-4-carbon": {
-    "cache_creation_input_token_cost": 2e-06,
-    "cache_creation_input_token_cost_priority": 3.6e-06,
+    "cache_creation_input_token_cost": 4e-06,
+    "cache_creation_input_token_cost_priority": 7.2e-06,
     "cache_read_input_token_cost": 2e-07,
     "cache_read_input_token_cost_batches": 1e-07,
     "cache_read_input_token_cost_flex": 1e-07,
@@ -4004,6 +4008,8 @@
     "web_search_billing_unit": "per_query"
   },
   "gemini-4-carbon-cyber-permissive": {
+    "cache_creation_input_token_cost": 4e-06,
+    "cache_creation_input_token_cost_priority": 7.2e-06,
     "cache_read_input_token_cost": 2e-07,
     "cache_read_input_token_cost_batches": 1e-07,
     "cache_read_input_token_cost_priority": 3.6e-07,
@@ -4210,6 +4216,8 @@
     "web_search_billing_unit": "per_query"
   },
   "gemini-4-neon-cyber-permissive": {
+    "cache_creation_input_token_cost": 3e-06,
+    "cache_creation_input_token_cost_priority": 5.4e-06,
     "cache_read_input_token_cost": 1.5e-07,
     "cache_read_input_token_cost_batches": 7.5e-08,
     "cache_read_input_token_cost_priority": 2.7e-07,
@@ -10581,10 +10589,13 @@
     "supports_vision": true
   },
   "gpt-live-1": {
+    "deprecation_date": "2027-06-01",
+    "deprecation_source": "https://developers.openai.com/api/docs/deprecations",
     "input_cost_per_second": 0.000833333333333,
     "litellm_provider": "openai",
     "mode": "realtime",
     "source": "https://developers.openai.com/api/docs/pricing",
+    "successor_model": "gpt-live-1.1",
     "supported_endpoints": [
       "/v1/live/sessions"
     ],
@@ -10721,6 +10732,8 @@
     "cache_read_input_audio_token_cost": 4e-07,
     "cache_read_input_image_token_cost": 5e-07,
     "cache_read_input_token_cost": 4e-07,
+    "deprecation_date": "2027-06-01",
+    "deprecation_source": "https://developers.openai.com/api/docs/deprecations",
     "input_cost_per_audio_token": 3.2e-05,
     "input_cost_per_image_token": 5e-06,
     "input_cost_per_token": 4e-06,
@@ -10734,6 +10747,7 @@
       "realtime_ga_only": 1
     },
     "source": "https://developers.openai.com/api/docs/pricing",
+    "successor_model": "gpt-realtime-2.1",
     "supported_endpoints": [
       "/v1/realtime"
     ],
